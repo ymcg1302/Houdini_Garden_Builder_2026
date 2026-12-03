@@ -15,3 +15,5 @@
   * continue working on the assets you planned
   * start moving them as digital assets into 1 folder
   * double check the set up before exporting
+
+<img width="466" height="408" alt="image" src="https://github.com/user-attachments/assets/b13485df-6c12-4949-a97c-8e7a1622b1b0" />
