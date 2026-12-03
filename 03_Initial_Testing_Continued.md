@@ -9,4 +9,8 @@
 ----
 
 * changes to pipeline: assembly can come earlier
-* not just working linearly = do not work on assembly at the last moment 
+* not just working linearly = do not work on assembly at the last moment
+* next steps:
+  * continue working on the assets you planned
+  * start moving them as digital assets into 1 folder
+  * double check the set up before exporting
