@@ -106,6 +106,10 @@ updated project setup
 
 <img width="352" height="331" alt="image" src="https://github.com/user-attachments/assets/4731efa0-0e4e-4a6c-98f2-13caf12a471a" />
 
+<img width="352" height="392" alt="image" src="https://github.com/user-attachments/assets/43d51835-fc23-49b2-8695-fd30ac5c4985" />
+
+<img width="356" height="356" alt="image" src="https://github.com/user-attachments/assets/946b7cf1-8e3b-4642-a951-d8b8b02ed751" />
+
 
 #### chess topiary
 
@@ -130,3 +134,21 @@ updated project setup
 <img width="359" height="170" alt="image" src="https://github.com/user-attachments/assets/effb48f1-82f2-46fb-bf21-1388bd991bff" />
 
 <img width="350" height="284" alt="image" src="https://github.com/user-attachments/assets/094ba104-da19-460d-a717-456b59cd85a4" />
+
+<img width="352" height="131" alt="image" src="https://github.com/user-attachments/assets/2acfbfad-dc16-4051-906d-e274c2f4d6bd" />
+
+<img width="348" height="113" alt="image" src="https://github.com/user-attachments/assets/326799e9-f09f-4b88-904d-3288b438cbe9" />
+
+<img width="361" height="422" alt="image" src="https://github.com/user-attachments/assets/a77faaed-f9cc-4e14-95d6-d2fa9e5d7405" />
+
+<img width="346" height="301" alt="image" src="https://github.com/user-attachments/assets/efdf2fd5-9cd7-494b-98ba-32b13ae0829b" />
+
+#### terrain
+
+<img width="341" height="385" alt="image" src="https://github.com/user-attachments/assets/42ee759f-58f8-4813-b74c-3df8765970ac" />
+
+<img width="349" height="151" alt="image" src="https://github.com/user-attachments/assets/ebda6cf4-e906-43e2-bee5-61ae19db8339" />
+
+<img width="353" height="275" alt="image" src="https://github.com/user-attachments/assets/0e3d9d7f-b146-442f-a188-d3efc6539eb1" />
+
+<img width="355" height="202" alt="image" src="https://github.com/user-attachments/assets/fa39589a-7207-476a-8bcf-daf65346ad9c" />
