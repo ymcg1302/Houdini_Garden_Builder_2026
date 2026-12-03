@@ -53,7 +53,15 @@ updated project setup
 4. [ ] Create roses
 5. [ ] Create hedge borders
 6. [ ] Package and document
-   
+
+----
+
+<img width="682" height="395" alt="image" src="https://github.com/user-attachments/assets/b0f114d1-5aa1-46de-ab2f-6bc9cfe62a57" />
+
+<img width="673" height="383" alt="image" src="https://github.com/user-attachments/assets/3d5647bd-929f-4ab5-8877-a5edda81d111" />
+
+<img width="682" height="394" alt="image" src="https://github.com/user-attachments/assets/a37b3b55-9b21-4616-947b-b1efd1ba1381" />
+
 ----
 
 <img width="540" height="361" alt="image" src="https://github.com/user-attachments/assets/ccd468b2-b498-45c8-bc58-812d988f297e" />
