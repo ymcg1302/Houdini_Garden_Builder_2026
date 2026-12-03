@@ -5,3 +5,8 @@
 [Topiary Garden](https://www.smithsonianmag.com/travel/art-topiary-gardening-ancienthere-are-five-modern-gems-180956159/)
 
 [More Examples](https://www.google.com/search?sca_esv=c6be22bff1f03525&rlz=1C5GCCM_en&sxsrf=AKL5yDh0KEbUx_Q0wOm09UkQuE2ftBox5w:1795433069998&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdbYfq_upmJPcFgYr-v9gSRGLfhZKM6eChVwqczuQLDZdM_9mG0rqUn8URHko9g9Iwq_AA9fxR20VeoBAdWeUB2DdYo8Ap2zmFjiuOX_Egvb19z551_unNf1ZPoGqy7Sy4oPWaCM5vKrhYlAhuZ81EY-EZ8Fq-KINPeEcZ5uVPHXuGR9DA&q=formal+topiary+garden&sa=X&ved=2ahUKEwjRmeuy_Z2YAxU4WEEAHVMaJgYQtKgLegQIGBAB&biw=1050&bih=579&dpr=4#sv=CAMSUxoyKhBlLXQ5aGhhU05hTEN6WXhNMg50OWhoYVNOYUxDell4TToOSlU3Xy1ZUG9meDRuUU0gBCoXCgFzEhBlLXQ5aGhhU05hTEN6WXhNGAEwAVACGAcgweLErwtKCBACGAEgAigB)
+
+----
+
+* changes to pipeline: assembly can come earlier
+* not just working linearly = do not work on assembly at the last moment 
