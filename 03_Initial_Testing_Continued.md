@@ -38,7 +38,17 @@
 updated project setup
 
 1. [X] Finish chess pieces
+     * [] King = 2 pieces (revolve + trace)
+     * [X] Queen = 1 revolve piece
+     * [x] Bishop = 1 revolve piece
+     * [] Knight = 2 pieces (revolve + trace)
+     * [x] Rook = 1 revolve piece
+     * [x] Pawn = 1 revolve piece
 2. [X] Finish card suits
+     * [X] Clubs 
+     * [X] Hearts
+     * [X] Diamonds
+     * [X] Spades 
 3. [ ] Test HDAs and switch setup
 4. [ ] Create roses
 5. [ ] Create hedge borders
