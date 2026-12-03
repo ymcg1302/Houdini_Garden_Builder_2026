@@ -17,3 +17,18 @@
   * double check the set up before exporting
 
 <img width="466" height="408" alt="image" src="https://github.com/user-attachments/assets/b13485df-6c12-4949-a97c-8e7a1622b1b0" />
+
+<img width="442" height="262" alt="image" src="https://github.com/user-attachments/assets/a790f875-a846-43ed-9094-5096213d59a4" />
+
+---
+
+#### masks
+
+* https://www.sidefx.com/docs/houdini/heightfields/masking.html#object-masks
+* https://www.sidefx.com/docs/houdini/nodes/sop/heightfield_copylayer.html
+* https://www.sidefx.com/docs/houdini/nodes/sop/heightfield_maskbyobject.html
+* https://youtu.be/ek1fZ1LRHgw?si=frKcC31D2BQYlCS4
+* https://youtu.be/zIFwCe1syQQ?si=kMQgXHOP3TwSZqI8
+* https://youtu.be/Lh-9AKzL3oo?si=Qps4b4qEdQ0yFFAR
+* [Extra](https://www.bsm3d.com/articles/houdini-environments-pipeline.html)
+* [Extra](https://www.artivoxa.com/houdini-scatter-distribute-creating-dense-beautiful-fields-of-geometry/)
