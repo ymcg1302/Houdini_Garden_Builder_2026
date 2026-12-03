@@ -78,4 +78,9 @@ updated project setup
 
 <img width="599" height="338" alt="image" src="https://github.com/user-attachments/assets/21f3ba2c-4322-404d-a660-1e26d704ef69" />
 
+<img width="514" height="368" alt="image" src="https://github.com/user-attachments/assets/36f62a70-3c24-4c7a-851f-8f8da33ec097" />
+
+<img width="522" height="392" alt="image" src="https://github.com/user-attachments/assets/d2c75b42-7882-47b4-8163-22ea67963ccd" />
+
+<img width="533" height="389" alt="image" src="https://github.com/user-attachments/assets/6e19f713-0488-4b71-9b6b-ea100e4fe931" />
 
