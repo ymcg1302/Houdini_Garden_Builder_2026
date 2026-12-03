@@ -89,3 +89,44 @@ updated project setup
 <img width="500" height="358" alt="image" src="https://github.com/user-attachments/assets/cb5ec812-1368-4ddf-acb6-b748e325aaf7" />
 
 <img width="497" height="353" alt="image" src="https://github.com/user-attachments/assets/165aaea4-77f4-45ab-9d4a-05422cc95ee8" />
+
+----
+
+#### card suit topiary
+
+<img width="347" height="320" alt="image" src="https://github.com/user-attachments/assets/1140963f-57d2-45e1-bb70-b003a34d53d7" />
+
+<img width="357" height="385" alt="image" src="https://github.com/user-attachments/assets/c693e032-7e2e-4037-a71a-26283b81ae3c" />
+
+<img width="358" height="226" alt="image" src="https://github.com/user-attachments/assets/19f896de-9df7-4cec-81e8-430a8b553fcf" />
+
+<img width="345" height="376" alt="image" src="https://github.com/user-attachments/assets/90396777-6b5b-4d00-85dc-609a0edc7879" />
+
+<img width="349" height="352" alt="image" src="https://github.com/user-attachments/assets/9609fc42-43a5-44df-a176-e2db037b32c7" />
+
+<img width="352" height="331" alt="image" src="https://github.com/user-attachments/assets/4731efa0-0e4e-4a6c-98f2-13caf12a471a" />
+
+
+#### chess topiary
+
+<img width="353" height="257" alt="image" src="https://github.com/user-attachments/assets/ce05d6df-a2e5-4bf9-8f13-86d6bdcb2d50" />
+
+<img width="350" height="260" alt="image" src="https://github.com/user-attachments/assets/14d8127f-b0df-497b-8ab9-6a53b3a5d80b" />
+
+<img width="355" height="299" alt="image" src="https://github.com/user-attachments/assets/b6254ca4-507b-4862-b43d-7aa02111f53e" />
+
+<img width="352" height="275" alt="image" src="https://github.com/user-attachments/assets/529585a7-5196-4826-a31e-e2c0f64de026" />
+
+<img width="340" height="326" alt="image" src="https://github.com/user-attachments/assets/a53464b6-146a-41df-8e1f-c05401c690e8" />
+
+<img width="359" height="245" alt="image" src="https://github.com/user-attachments/assets/e2592660-389c-4236-bc9a-e138bca7b621" />
+
+<img width="347" height="320" alt="image" src="https://github.com/user-attachments/assets/a99bdeea-1c6f-406d-a9ce-30c7233cb6c6" />
+
+<img width="350" height="408" alt="image" src="https://github.com/user-attachments/assets/fbcd4f02-833b-44a0-a083-b1d00f7d9e00" />
+
+<img width="347" height="194" alt="image" src="https://github.com/user-attachments/assets/7e9d49bb-ac46-4bc8-a071-ee54a9088aeb" />
+
+<img width="359" height="170" alt="image" src="https://github.com/user-attachments/assets/effb48f1-82f2-46fb-bf21-1388bd991bff" />
+
+<img width="350" height="284" alt="image" src="https://github.com/user-attachments/assets/094ba104-da19-460d-a717-456b59cd85a4" />
