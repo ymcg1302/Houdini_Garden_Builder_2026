@@ -41,7 +41,7 @@ updated project setup
      * [X] King = 2 pieces (revolve + trace)
      * [X] Queen = 1 revolve piece
      * [x] Bishop = 1 revolve piece
-     * [] Knight = 2 pieces (revolve + trace)
+     * [X] Knight = 2 pieces (revolve + trace)
      * [x] Rook = 1 revolve piece
      * [x] Pawn = 1 revolve piece
 2. [X] Finish card suits
