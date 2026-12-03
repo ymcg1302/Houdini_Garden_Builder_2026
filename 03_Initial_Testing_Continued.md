@@ -189,3 +189,12 @@ updated project setup
 <img width="356" height="301" alt="image" src="https://github.com/user-attachments/assets/450007f8-f43e-4263-bf87-32d9f933a21b" />
 
 <img width="352" height="383" alt="image" src="https://github.com/user-attachments/assets/fb68e272-3cd5-4df8-bb88-32d9f1b8a14d" />
+
+----
+
+#### extras 
+
+* [Grass](https://youtu.be/-q13eJOztyg?si=RuKgyxBOeKdijxd8)
+* [Rook](https://www.bing.com/images/search?q=Simple+Rook+Piece&form=IRTRRL&first=1)
+* [Bishop](https://www.bing.com/images/search?q=bishop+piece&qs=n&form=QBIR&sp=-1&lq=0&pq=bishop+piece&sc=9-12&cvid=D1F8EEE07F96482E9E97252F7C4BB9C5&first=1&cw=1177&ch=975)
+* [King](https://www.bing.com/search?pglt=417&q=king+piece+cross+top&cvid=97c0bab5dde9485195a72acf4bc8b4aa&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCDQ5MzBqMGo3qAIAsAIA&FORM=ANNTA1&PC=LCTS)
