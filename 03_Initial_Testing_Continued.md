@@ -9,6 +9,7 @@
 ----
 
 * changes to pipeline: assembly can come earlier
+* start thinking of the garden as a whole and not just individual elements
 * not just working linearly = do not work on assembly at the last moment
 * next steps:
   * continue working on the assets you planned
