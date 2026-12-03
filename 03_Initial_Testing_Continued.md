@@ -61,3 +61,5 @@ updated project setup
 <img width="829" height="389" alt="image" src="https://github.com/user-attachments/assets/5495c389-c918-4ada-a45f-c886466c6a5d" />
 
 <img width="806" height="404" alt="image" src="https://github.com/user-attachments/assets/9fdd7c6b-7d65-48bc-adbc-9d32ae34b87b" />
+
+<img width="638" height="349" alt="image" src="https://github.com/user-attachments/assets/25cf312b-ebfc-4a7a-b25c-9bb9fe9eaeca" />
