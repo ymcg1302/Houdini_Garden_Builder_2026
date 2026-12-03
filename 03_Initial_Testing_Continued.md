@@ -194,6 +194,8 @@ updated project setup
 
 #### extras 
 
+[AI Chat](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiMTE0YjU0OTgtZDE4OS00YzQwLWI0ZmYtZmI1ZjBlYThjMDMzIiwiY29udmVyc2F0aW9uSWQiOiI5MWE0MmFkNS0wMGZmLTRlZDQtOTM4Zi00YjdkYTE1MjFkNTcifQ%3D%3D)
+
 * [Grass](https://youtu.be/-q13eJOztyg?si=RuKgyxBOeKdijxd8)
 * [Rook](https://www.bing.com/images/search?q=Simple+Rook+Piece&form=IRTRRL&first=1)
 * [Bishop](https://www.bing.com/images/search?q=bishop+piece&qs=n&form=QBIR&sp=-1&lq=0&pq=bishop+piece&sc=9-12&cvid=D1F8EEE07F96482E9E97252F7C4BB9C5&first=1&cw=1177&ch=975)
