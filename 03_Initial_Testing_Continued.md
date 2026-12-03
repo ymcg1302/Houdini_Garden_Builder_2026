@@ -37,8 +37,8 @@
 
 updated project setup
 
-1. [ ] Finish chess pieces
-2. [ ] Finish card suits
+1. [X] Finish chess pieces
+2. [X] Finish card suits
 3. [ ] Test HDAs and switch setup
 4. [ ] Create roses
 5. [ ] Create hedge borders
