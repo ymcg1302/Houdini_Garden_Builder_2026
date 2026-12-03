@@ -38,7 +38,7 @@
 updated project setup
 
 1. [X] Finish chess pieces
-     * [] King = 2 pieces (revolve + trace)
+     * [X] King = 2 pieces (revolve + trace)
      * [X] Queen = 1 revolve piece
      * [x] Bishop = 1 revolve piece
      * [] Knight = 2 pieces (revolve + trace)
