@@ -32,3 +32,14 @@
 * https://youtu.be/Lh-9AKzL3oo?si=Qps4b4qEdQ0yFFAR
 * [Extra](https://www.bsm3d.com/articles/houdini-environments-pipeline.html)
 * [Extra](https://www.artivoxa.com/houdini-scatter-distribute-creating-dense-beautiful-fields-of-geometry/)
+
+-----
+
+updated project setup
+
+1. Finish chess pieces
+2. Finish card suits
+3. Test HDAs and switch setup
+4. Create roses
+5. Create hedge borders
+6. Package and document
