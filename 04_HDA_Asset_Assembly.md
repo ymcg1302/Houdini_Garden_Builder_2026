@@ -7,6 +7,201 @@
 
 #### Card suit HDA
 
+# Card Suit HDA Checklist
+
+## Phase 1 - Core Functionality
+
+### Completed
+- [x] Create individual suit assets
+- [x] Create border assets
+- [x] Create filled assets
+- [x] Add output nulls
+- [x] Object Merge assets into assembly networks
+- [x] Create Border Suit Switch
+- [x] Create Filled Suit Switch
+- [x] Create Style Switch (Border ↔ Filled)
+- [x] Test all switch combinations
+
+---
+
+## Phase 2 - HDA Conversion
+
+- [ ] Collapse assembly network into subnet
+- [ ] Convert subnet into HDA
+- [ ] Create HDA name and icon
+- [ ] Test HDA instance creation
+- [ ] Test multiple copies in scene
+- [ ] Verify all switches still function
+
+---
+
+## Phase 3 - User Parameters
+
+### Suit Selection
+
+- [ ] Suit Type
+  - [ ] Spade
+  - [ ] Heart
+  - [ ] Diamond
+  - [ ] Club
+
+### Style Selection
+
+- [ ] Border
+- [ ] Filled
+
+---
+
+## Phase 4 - Transform Controls
+
+### Scale
+
+#### Minimum Viable Version
+
+- [ ] Uniform Scale
+
+#### Optional Advanced Controls
+
+- [ ] Width Scale
+- [ ] Height Scale
+- [ ] Depth Scale
+
+### Rotation
+
+#### Minimum Viable Version
+
+- [ ] Rotation Y
+
+#### Optional Advanced Controls
+
+- [ ] Rotation X
+- [ ] Rotation Z
+
+---
+
+## Phase 5 - Topiary Controls
+
+### Leaf Controls
+
+- [ ] Leaf Density
+- [ ] Leaf Scale
+
+### Variation Controls
+
+- [ ] Noise Amount
+- [ ] Seed
+
+---
+
+## Phase 6 - Single Suit / Suit Set
+
+### Mode
+
+- [ ] Single Suit
+- [ ] Suit Set
+
+### Single Suit Mode
+
+- [ ] Display one selected suit
+
+### Suit Set Mode
+
+- [ ] Generate all four suits
+- [ ] Verify spacing
+- [ ] Verify scaling
+
+---
+
+## Phase 7 - Suit Set Controls
+
+### Distribution
+
+- [ ] Standard Order
+  - Spade
+  - Heart
+  - Diamond
+  - Club
+
+- [ ] Reverse Order
+  - Club
+  - Diamond
+  - Heart
+  - Spade
+
+- [ ] Random
+
+### Layout
+
+- [ ] Spacing
+- [ ] Scale Multiplier
+
+### Randomization
+
+- [ ] Random Seed
+
+---
+
+## Phase 8 - Polish
+
+### Naming
+
+- [ ] Clean node names
+- [ ] Clean parameter names
+
+### User Experience
+
+- [ ] Add parameter descriptions
+- [ ] Add Help Card content
+- [ ] Organize parameter folders
+
+### Testing
+
+- [ ] Border mode test
+- [ ] Filled mode test
+- [ ] Single suit test
+- [ ] Suit set test
+- [ ] Random distribution test
+- [ ] Multiple HDA instances test
+
+---
+
+# Suggested Build Order
+
+## Today
+
+1. HDA Conversion
+2. Suit Type Menu
+3. Style Menu
+4. Uniform Scale
+5. Rotation
+
+## Next
+
+1. Single Suit / Suit Set
+2. Spacing Control
+3. Distribution Controls
+4. Randomization
+
+## Final Polish
+
+1. Leaf Density
+2. Leaf Scale
+3. Noise Controls
+4. Tooltips
+5. Help Card
+6. Usability Testing
+
+---
+
+# Future Ideas (Out of Scope for First Pass)
+
+- Additional card suit styles
+- Rose integration
+- Automatic garden placement
+- Path-based suit placement
+- Wonderland-themed variations
+
+
 <img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/864f65f9-72fd-4233-8460-37b39f985f73" />
 
 <img width="347" height="298" alt="image" src="https://github.com/user-attachments/assets/62b75b5e-727c-48a3-811d-a925e1203e5f" />
