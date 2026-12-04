@@ -201,6 +201,9 @@
 - Path-based suit placement
 - Wonderland-themed variations
 
+----
+
+<img width="371" height="429" alt="image" src="https://github.com/user-attachments/assets/42e753bc-289c-4c00-b561-15fed0d4026e" />
 
 <img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/864f65f9-72fd-4233-8460-37b39f985f73" />
 
