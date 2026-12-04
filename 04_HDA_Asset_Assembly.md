@@ -29,9 +29,9 @@
 - [x] Collapse assembly network into subnet
 - [x] Convert subnet into HDA
 - [x] Create HDA name and icon
-- [ ] Test HDA instance creation
-- [ ] Test multiple copies in scene
-- [ ] Verify all switches still function
+- [X] Test HDA instance creation
+- [X] Test multiple copies in scene
+- [X] Verify all switches still function
 
 ---
 
