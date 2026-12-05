@@ -1,6 +1,7 @@
 
 [AI Chat 1](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiOWQ1ZGJlMGMtNjlmMS00YzJkLWE4YmUtMTA0ODQwYTJlOTIyIiwiY29udmVyc2F0aW9uSWQiOiI5MWE0MmFkNS0wMGZmLTRlZDQtOTM4Zi00YjdkYTE1MjFkNTcifQ%3D%3D)
 [AI Chat 2](https://share.gemini.google/Flx2LyP7SkYT)
+[Ref](https://youtu.be/vK-aovsjQV8?si=69O4LJ_qg2YtlX2M)
 
 10:14 am, 04/12/26
 
@@ -230,6 +231,8 @@
 
 -----
 
+<img width="590" height="347" alt="image" src="https://github.com/user-attachments/assets/67be8b95-a0b6-4665-a632-378adcf20d60" />
+
 <img width="797" height="454" alt="image" src="https://github.com/user-attachments/assets/5ad5b1b9-e9ff-4fdd-8155-bfdcfd78ad83" />
 
 <img width="759" height="337" alt="image" src="https://github.com/user-attachments/assets/73a5a325-8781-40c7-a76f-bfacadc4935a" />
@@ -239,3 +242,10 @@
 <img width="840" height="473" alt="image" src="https://github.com/user-attachments/assets/5137b28b-e536-4740-b7e0-bcb114f50142" />
 
 <img width="845" height="445" alt="image" src="https://github.com/user-attachments/assets/8c61a98b-ab31-42ec-bd3c-90242288830c" />
+
+<img width="763" height="464" alt="image" src="https://github.com/user-attachments/assets/5af9d0f3-8f83-4489-92a4-cfd66deb131b" />
+
+<img width="853" height="467" alt="image" src="https://github.com/user-attachments/assets/15a469d7-0264-41b5-bb51-2d36d1b2bdf9" />
+
+<img width="769" height="455" alt="image" src="https://github.com/user-attachments/assets/c53bce9d-71cc-456a-b22c-529c9ebea698" />
+
