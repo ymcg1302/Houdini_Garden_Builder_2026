@@ -97,12 +97,12 @@
 
 ### Mode
 
-- [ ] Single Suit
-- [ ] Suit Set
+- [x] Single Suit
+- [x] Suit Set
 
 ### Single Suit Mode
 
-- [ ] Display one selected suit
+- [x] Display one selected suit
 
 ### Suit Set Mode
 
