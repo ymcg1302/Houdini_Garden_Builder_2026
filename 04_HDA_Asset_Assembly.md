@@ -112,7 +112,7 @@
 
 ---
 
-## Phase 7 - Suit Set Controls
+## Phase 7 - Suit Set Controls (Stretch Goal)
 
 ### Distribution
 
@@ -141,27 +141,30 @@
 
 ---
 
-## Phase 8 - Polish
+<img width="392" height="291" alt="image" src="https://github.com/user-attachments/assets/d47c4956-bcc2-4db3-ab24-2f1fe5674c85" />
+
+
+## Phase 8 - Polish 
 
 ### Naming
 
-- [ ] Clean node names
-- [ ] Clean parameter names
+- [x] Clean node names
+- [x] Clean parameter names
 
 ### User Experience
 
-- [ ] Add parameter descriptions
-- [ ] Add Help Card content
-- [ ] Organize parameter folders
+- [x] Add parameter descriptions
+- [x] Add Help Card content
+- [x] Organize parameter folders
 
 ### Testing
 
-- [ ] Border mode test
-- [ ] Filled mode test
-- [ ] Single suit test
-- [ ] Suit set test
-- [ ] Random distribution test
-- [ ] Multiple HDA instances test
+- [x] Border mode test
+- [x] Filled mode test
+- [x] Single suit test
+- [x] Suit set test
+- [x] Random distribution test
+- [x] Multiple HDA instances test
 
 ---
 
