@@ -58,7 +58,7 @@
 
 #### Minimum Viable Version
 
-- [ ] Uniform Scale
+- [x] Uniform Scale
 
 #### Optional Advanced Controls
 
