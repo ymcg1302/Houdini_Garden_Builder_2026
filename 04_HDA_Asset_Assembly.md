@@ -39,16 +39,16 @@
 
 ### Suit Selection
 
-- [ ] Suit Type
-  - [ ] Spade
-  - [ ] Heart
-  - [ ] Diamond
-  - [ ] Club
+- [X] Suit Type
+  - [X] Spade
+  - [X] Heart
+  - [X] Diamond
+  - [X] Club
 
 ### Style Selection
 
-- [ ] Border
-- [ ] Filled
+- [X] Border
+- [X] Filled
 
 ---
 
