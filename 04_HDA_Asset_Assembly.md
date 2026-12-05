@@ -62,20 +62,20 @@
 
 #### Optional Advanced Controls
 
-- [ ] Width Scale
-- [ ] Height Scale
-- [ ] Depth Scale
+- [x] Width Scale
+- [X] Height Scale
+- [X] Depth Scale
 
 ### Rotation
 
 #### Minimum Viable Version
 
-- [ ] Rotation Y
+- [X] Rotation Y
 
 #### Optional Advanced Controls
 
-- [ ] Rotation X
-- [ ] Rotation Z
+- [X] Rotation X
+- [X] Rotation Z
 
 ---
 
