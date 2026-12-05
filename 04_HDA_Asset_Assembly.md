@@ -83,13 +83,13 @@
 
 ### Leaf Controls
 
-- [ ] Leaf Density
-- [ ] Leaf Scale
+- [x] Leaf Density
+- [x] Leaf Scale
 
 ### Variation Controls
 
-- [ ] Noise Amount
-- [ ] Seed
+- [x] Noise Amount
+- [x] Seed
 
 ---
 
