@@ -1,5 +1,6 @@
 
 [AI Chat 1](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiOWQ1ZGJlMGMtNjlmMS00YzJkLWE4YmUtMTA0ODQwYTJlOTIyIiwiY29udmVyc2F0aW9uSWQiOiI5MWE0MmFkNS0wMGZmLTRlZDQtOTM4Zi00YjdkYTE1MjFkNTcifQ%3D%3D)
+[AI Chat 2](https://share.gemini.google/Flx2LyP7SkYT)
 
 10:14 am, 04/12/26
 
