@@ -14,6 +14,7 @@ Student ID: 5700252
 | [01_Ideation_Stage](01_Ideation_Stage.md) | Initial ideas, research, and pipeline methods |
 | [02_Intial_Testing](02_Initial_Testing.md) | Initial testing, AI feedback, implementation and takeaways |
 | [03_Initial_Testing_Continued](03_Initial_Testing_Continued.md) | Initial testing continued, HDAs next! |
+| [04_HDA_Asset_Assembly](04_HDA_Asset_Assembly.md) | Initial HDA Testing! |
 ---
 
 <img src="https://media.giphy.com/media/MGdfeiKtEiEPS/giphy.gif" width="250" align="right">
