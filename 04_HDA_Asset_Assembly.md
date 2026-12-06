@@ -3,6 +3,9 @@
 [AI Chat 2](https://share.gemini.google/Flx2LyP7SkYT)
 [Ref](https://youtu.be/vK-aovsjQV8?si=69O4LJ_qg2YtlX2M)
 [Ref2](https://youtu.be/-q13eJOztyg?si=qHYOZlPzkg78wE1B)
+[ref3](https://youtu.be/ybk8XWBnO4o?si=jW9YRBghiTcjYW49)
+[ref4](https://youtu.be/SiT4r22BWY8?si=O6vmMn7yWgOlpGvG)
+[ref5](https://www.sidefx.com/docs/houdini/assets/install.html)
 
 10:14 am, 04/12/26
 
