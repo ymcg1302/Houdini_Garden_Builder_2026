@@ -261,15 +261,19 @@
 
 #### feedback to ask for and notes for next task
 
+[default values](https://youtu.be/8uSzejEIZBU?si=JSQmz1ii3OX9LJT6)
+
 * position and randomization for card suits
 * mask for grass
-* Make default values so that it doesn't show up as 0
+* Make default values so that it doesn't show up as 0 = do this after the feedback from Phil  
 * it takes time for the first thing to activate
+* from a user point of view = what would you find helpful, but what would you think someone else would find helpful if they used your tool. are they a beginner? are they advanced or intermediate? 
 
 * Add default values when importing so you have a beginning asset. I’m not sure why it starts immediately from 0 = check your default range settings = it’s cause I see things to 0
 * Troubleshooting: focusing on going back to backups and old files to pinpoint exact issue
 * Be mindful of promoting attributes/parameters vs pasting relative paths = one dives into the node, one brings a node forward = both directions are equally important
 * Always check for hidden parameters, delete what is not needed but double check corrections before you do
+* steps for the coming assets = create a first pass, start on the first pass of the type properties and add more or remove as needed, then do an assembly test with the default properties = do the same for the chessboard, the topiaries, and then the remainders. 
 
 ----
 
