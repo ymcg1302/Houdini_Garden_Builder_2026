@@ -280,4 +280,5 @@
 
 <img width="380" height="299" alt="Screenshot 2026-12-04 115419" src="https://github.com/user-attachments/assets/d0720d3a-b4d2-4452-b681-c928b081a00a" />
 
+<img width="698" height="527" alt="image" src="https://github.com/user-attachments/assets/6695fde8-8871-4101-bcdb-dcce4c6bb7e1" />
 
