@@ -263,6 +263,7 @@
 
 * position and randomization for card suits
 * mask for grass
+* Make default values so that it doesn't show up as 0
 * it takes time for the first thing to activate
 
 * Add default values when importing so you have a beginning asset. I’m not sure why it starts immediately from 0 = check your default range settings = it’s cause I see things to 0
