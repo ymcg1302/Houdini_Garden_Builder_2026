@@ -259,11 +259,18 @@
 
 ----
 
-#### feedback to ask for 
+#### feedback to ask for and notes for next task
 
 * position and randomization for card suits
 * mask for grass
 * it takes time for the first thing to activate
-  
+
+* Add default values when importing so you have a beginning asset. I’m not sure why it starts immediately from 0 = check your default range settings = it’s cause I see things to 0
+* Troubleshooting: focusing on going back to backups and old files to pinpoint exact issue
+* Be mindful of promoting attributes/parameters vs pasting relative paths = one dives into the node, one brings a node forward = both directions are equally important
+* Always check for hidden parameters, delete what is not needed but double check corrections before you do
+
+----
+
 
 
