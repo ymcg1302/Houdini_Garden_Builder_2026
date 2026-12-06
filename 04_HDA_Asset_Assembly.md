@@ -1,5 +1,3 @@
-<img width="380" height="299" alt="Screenshot 2026-12-04 115419" src="https://github.com/user-attachments/assets/9e340489-8857-40b9-ab5f-c44e6b39a890" />
-
 [AI Chat 1](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiOWQ1ZGJlMGMtNjlmMS00YzJkLWE4YmUtMTA0ODQwYTJlOTIyIiwiY29udmVyc2F0aW9uSWQiOiI5MWE0MmFkNS0wMGZmLTRlZDQtOTM4Zi00YjdkYTE1MjFkNTcifQ%3D%3D)
 [AI Chat 2](https://share.gemini.google/Flx2LyP7SkYT)
 [Ref](https://youtu.be/vK-aovsjQV8?si=69O4LJ_qg2YtlX2M)
