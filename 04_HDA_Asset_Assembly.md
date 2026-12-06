@@ -2,6 +2,7 @@
 [AI Chat 1](https://copilot.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiOWQ1ZGJlMGMtNjlmMS00YzJkLWE4YmUtMTA0ODQwYTJlOTIyIiwiY29udmVyc2F0aW9uSWQiOiI5MWE0MmFkNS0wMGZmLTRlZDQtOTM4Zi00YjdkYTE1MjFkNTcifQ%3D%3D)
 [AI Chat 2](https://share.gemini.google/Flx2LyP7SkYT)
 [Ref](https://youtu.be/vK-aovsjQV8?si=69O4LJ_qg2YtlX2M)
+[Ref2](https://youtu.be/-q13eJOztyg?si=qHYOZlPzkg78wE1B)
 
 10:14 am, 04/12/26
 
