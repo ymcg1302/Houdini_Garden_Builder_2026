@@ -263,5 +263,7 @@
 
 * position and randomization for card suits
 * mask for grass
+* it takes time for the first thing to activate
+  
 
 
