@@ -255,3 +255,13 @@
 
 <img width="805" height="416" alt="image" src="https://github.com/user-attachments/assets/6a436d52-74e3-4172-9548-97cbdc57d201" />
 
+<img width="833" height="401" alt="image" src="https://github.com/user-attachments/assets/21842881-2506-416f-b4fa-6eeac76e14e5" />
+
+----
+
+#### feedback to ask for 
+
+* position and randomization for card suits
+* mask for grass
+
+
